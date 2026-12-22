@@ -1,0 +1,11 @@
+{
+  "name": "temporal-banking-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A banking date layer on Temporal, next to the Date bugs it replaces. Zero dependencies.",
+  "scripts": {
+    "demo": "node --harmony-temporal src/demo.ts",
+    "test": "node --harmony-temporal --test tests/banking-dates.test.ts"
+  }
+}
